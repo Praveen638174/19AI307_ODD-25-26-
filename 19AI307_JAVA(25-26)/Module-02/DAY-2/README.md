@@ -27,8 +27,8 @@ To write a Java program that defines a method cube(int x) which internally calls
 ## PROGRAM:
 /*
 Program to implement a Methods using Java
-## Developed by: PRAVEEN RAJ G
-## RegisterNumber: 212224040245
+## Developed by: AJITH A
+## RegisterNumber: 212224230012
 */
 
 ## SOURCE CODE:
@@ -54,3 +54,9 @@ public class main
         int n=sc.nextInt();
         demo d=new demo();
         System.out.println(d.cube(n));
+    }
+}
+```
+## OUTPUT:
+<img width="495" height="148" alt="image" src="https://github.com/user-attachments/assets/4cb4287e-3663-436b-b466-aa753393566a" />
+Therefore the program successfully computes the cube of a number by internally using the square method.
