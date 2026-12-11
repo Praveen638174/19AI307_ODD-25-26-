@@ -47,6 +47,35 @@ class Car {
         System.out.println("Brand: " + brand);
         System.out.println("Color: " + color);
         System.out.println("Year: " + year);
+
+        Car car1 = new Car();
+        car1.brand = scanner.nextLine();
+        car1.color = scanner.nextLine();
+        car1.year = scanner.nextInt();
+        scanner.nextLine();
+
+        
+        Car car2 = new Car();
+        car2.brand = scanner.nextLine();
+        car2.color = scanner.nextLine();
+        car2.year = scanner.nextInt();
+
+        car1.printDetails();
+        car2.printDetails();
+
+        scanner.close();
+    }
+}
+```
+
+
+## OUTPUT:
+<img width="492" height="582" alt="image" src="https://github.com/user-attachments/assets/7040d6ff-0453-4b99-97cb-1ced88b04df1" />
+
+
+## RESULT:
+Therefore,the program successfully creates two Car objects and assigns values to their attributes.
+
     }
 }
 
