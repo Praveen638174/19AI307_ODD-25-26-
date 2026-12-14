@@ -1,4 +1,10 @@
 # Ex.No:4(C)  COMPOSITION IN JAVA
+```
+import java.util.Scanner;
+
+interface Herbivore {}
+interface Carnivore {
+    void eat(Herbivore h);
 }
 
 class Wildebeest implements Herbivore {}
